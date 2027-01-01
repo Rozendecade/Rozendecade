@@ -28,6 +28,7 @@ I tinker with AI agent workflows, desktop tooling, and visual craft — turning 
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
+| **[HKFund · 港元资金面与企业存款监控](https://hk-liquidity-demo.pages.dev/)** | 本地优先（Local-First）港元流动性监控与企业存款定价实证平台：整合 HKMA / HKAB / HKEX / NY Fed / US Treasury 18 个官方源（127 序列 · 49,908 行冷数据）、Post-FINI IPO 吸纳建模、Regime v4 回测（短端相关性 `-0.89`）与严格 2 页 A4 高管简报。 | [Live Demo](https://hk-liquidity-demo.pages.dev/) · `Private Repo (On Request)` |
 | **[City Pop Gemini Theme](https://github.com/Rozendecade/antigravity-citypop-gemini-theme)** | 1980s Japanese City Pop midnight dark theme for Antigravity, with rooftop Home wallpaper & animated HD-2D pixel Gemini catgirl companion. | [Repo](https://github.com/Rozendecade/antigravity-citypop-gemini-theme) · [v1.0.0 ZIP](https://github.com/Rozendecade/antigravity-citypop-gemini-theme/releases/tag/v1.0.0) |
 
 ---
